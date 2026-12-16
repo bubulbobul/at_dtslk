@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import Layout from './components/Layout'
 import Accueil from './pages/Accueil'
 import Formations from './pages/Formations'
@@ -14,7 +14,7 @@ import Confidentialite from './pages/Confidentialite'
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Accueil />} />
@@ -30,7 +30,7 @@ function App() {
           <Route path="/confidentialite" element={<Confidentialite />} />
         </Route>
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
 
