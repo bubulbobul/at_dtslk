@@ -8,7 +8,9 @@
       "Bash(mv /mnt/c/Users/winda/Desktop/dev/at_dtslk/code/dataslk-tmp/* /mnt/c/Users/winda/Desktop/dev/at_dtslk/code/)",
       "Bash(rmdir /mnt/c/Users/winda/Desktop/dev/at_dtslk/code/dataslk-tmp)",
       "Bash(npm install:*)",
-      "Bash(git:*)"
+      "Bash(git:*)",
+      "Bash(gh api:*)",
+      "Bash(ssh:*)"
     ]
   }
 }
