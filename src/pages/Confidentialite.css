@@ -1,0 +1,92 @@
+/* Confidentialite.css */
+
+.confidentialite-hero {
+  background-color: #0f1b2d;
+  color: #fff;
+  padding: 80px 24px 64px;
+  text-align: center;
+}
+
+.confidentialite-hero h1 {
+  font-size: 2.4rem;
+  color: #f5c518;
+}
+
+.confidentialite-content {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 64px 24px 80px;
+}
+
+.conf-section {
+  margin-bottom: 36px;
+}
+
+.conf-section h2 {
+  font-size: 1.25rem;
+  color: #0f1b2d;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #f5c518;
+  display: inline-block;
+}
+
+.conf-section p {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #3a4455;
+  margin-bottom: 10px;
+}
+
+.conf-section a {
+  color: #0f1b2d;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.conf-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.conf-section ul li {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #3a4455;
+}
+
+.conf-section ul li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 8px;
+  height: 8px;
+  background-color: #f5c518;
+  border-radius: 50%;
+}
+
+.conf-footer {
+  margin-top: 48px;
+  text-align: center;
+  font-style: italic;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .confidentialite-hero {
+    padding: 56px 20px 48px;
+  }
+
+  .confidentialite-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .confidentialite-content {
+    padding: 40px 20px 60px;
+  }
+}

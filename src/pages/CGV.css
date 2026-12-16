@@ -1,0 +1,95 @@
+/* CGV.css */
+
+.cgv-hero {
+  background-color: #0f1b2d;
+  color: #fff;
+  padding: 80px 24px 64px;
+  text-align: center;
+}
+
+.cgv-hero h1 {
+  font-size: 2.4rem;
+  color: #f5c518;
+  margin-bottom: 16px;
+}
+
+.cgv-hero p {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #cdd5e0;
+}
+
+.cgv-content {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 64px 24px 80px;
+}
+
+.cgv-download {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.cgv-download .btn-gold {
+  display: inline-block;
+  background-color: #f5c518;
+  color: #0f1b2d;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.cgv-download .btn-gold:hover {
+  background-color: #e0b310;
+}
+
+.cgv-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.cgv-article h2 {
+  font-size: 1.2rem;
+  color: #0f1b2d;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f5c518;
+  display: inline-block;
+}
+
+.cgv-article p {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #3a4455;
+}
+
+.cgv-footer {
+  margin-top: 56px;
+  text-align: center;
+  font-style: italic;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .cgv-hero {
+    padding: 56px 20px 48px;
+  }
+
+  .cgv-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .cgv-content {
+    padding: 40px 20px 60px;
+  }
+
+  .cgv-article h2 {
+    font-size: 1.1rem;
+  }
+}

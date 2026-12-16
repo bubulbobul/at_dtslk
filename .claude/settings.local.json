@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npx create-vite@latest . --template react)",
+      "Bash(npx:*)",
+      "Bash(shopt -s dotglob)",
+      "Bash(mv /mnt/c/Users/winda/Desktop/dev/at_dtslk/code/dataslk-tmp/* /mnt/c/Users/winda/Desktop/dev/at_dtslk/code/)",
+      "Bash(rmdir /mnt/c/Users/winda/Desktop/dev/at_dtslk/code/dataslk-tmp)",
+      "Bash(npm install:*)"
+    ]
+  }
+}

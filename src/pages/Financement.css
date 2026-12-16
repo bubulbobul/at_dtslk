@@ -1,0 +1,104 @@
+/* Financement.css */
+
+.financement-hero {
+  background-color: #0f1b2d;
+  color: #fff;
+  padding: 80px 24px 64px;
+  text-align: center;
+}
+
+.financement-hero h1 {
+  font-size: 2.4rem;
+  color: #f5c518;
+  margin-bottom: 16px;
+}
+
+.financement-hero p {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #cdd5e0;
+}
+
+.financement-options {
+  padding: 64px 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.financement-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.financement-card {
+  background: #fff;
+  border: 1px solid #e0e4ea;
+  border-radius: 10px;
+  padding: 32px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.financement-card:hover {
+  box-shadow: 0 8px 24px rgba(15, 27, 45, 0.12);
+  transform: translateY(-2px);
+}
+
+.financement-card-icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.financement-card h2 {
+  font-size: 1.25rem;
+  color: #0f1b2d;
+  margin-bottom: 10px;
+}
+
+.financement-card p {
+  font-size: 1rem;
+  color: #3a4455;
+  line-height: 1.6;
+}
+
+.financement-cta {
+  text-align: center;
+  padding: 0 24px 80px;
+}
+
+.financement-cta .btn-gold {
+  display: inline-block;
+  background-color: #f5c518;
+  color: #0f1b2d;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.financement-cta .btn-gold:hover {
+  background-color: #e0b310;
+}
+
+@media (max-width: 768px) {
+  .financement-hero {
+    padding: 56px 20px 48px;
+  }
+
+  .financement-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .financement-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .financement-card {
+    padding: 24px;
+  }
+}

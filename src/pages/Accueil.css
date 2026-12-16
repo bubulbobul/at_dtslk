@@ -1,0 +1,201 @@
+/* Accueil.css */
+
+.accueil-hero {
+  background-color: #0f1b2d;
+  color: #fff;
+  padding: 80px 24px 64px;
+  text-align: center;
+}
+
+.accueil-hero h1 {
+  font-size: 2.4rem;
+  color: #f5c518;
+  margin-bottom: 16px;
+}
+
+.accueil-hero p {
+  max-width: 720px;
+  margin: 0 auto 32px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #cdd5e0;
+}
+
+.hero-ctas {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-gold {
+  display: inline-block;
+  background-color: #f5c518;
+  color: #0f1b2d;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.btn-gold:hover {
+  background-color: #e0b310;
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 2px solid #f5c518;
+  color: #f5c518;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-outline:hover {
+  background-color: #f5c518;
+  color: #0f1b2d;
+}
+
+/* Sections */
+.accueil-section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 56px 24px;
+}
+
+.accueil-section h2 {
+  font-size: 1.6rem;
+  color: #0f1b2d;
+  margin-bottom: 24px;
+}
+
+/* Pourquoi */
+.pourquoi-list {
+  list-style: none;
+  padding: 0;
+}
+
+.pourquoi-list li {
+  position: relative;
+  padding: 12px 0 12px 28px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.pourquoi-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #f5c518;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* Table */
+.accueil-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.accueil-table th {
+  background-color: #0f1b2d;
+  color: #f5c518;
+  text-align: left;
+  padding: 12px 16px;
+  font-weight: 600;
+}
+
+.accueil-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.accueil-table tbody tr:hover {
+  background-color: #f9f5e0;
+}
+
+.accueil-table a {
+  color: #0f1b2d;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.accueil-table a:hover {
+  color: #f5c518;
+}
+
+/* Steps */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.step-card {
+  background: #f7f8fa;
+  border-radius: 8px;
+  padding: 24px;
+  text-align: center;
+  border-top: 4px solid #f5c518;
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #0f1b2d;
+  color: #f5c518;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+.step-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* Resultats preview */
+.resultats-preview {
+  background-color: #f7f8fa;
+  border-radius: 8px;
+  padding: 32px;
+  text-align: center;
+}
+
+.resultats-preview p {
+  margin-bottom: 20px;
+  color: #555;
+  font-size: 1.05rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .accueil-hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .accueil-hero p {
+    font-size: 1rem;
+  }
+
+  .accueil-table th,
+  .accueil-table td {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+}

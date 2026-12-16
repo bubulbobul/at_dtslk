@@ -1,0 +1,97 @@
+/* MentionsLegales.css */
+
+.mentions-hero {
+  background-color: #0f1b2d;
+  color: #fff;
+  padding: 80px 24px 64px;
+  text-align: center;
+}
+
+.mentions-hero h1 {
+  font-size: 2.4rem;
+  color: #f5c518;
+}
+
+.mentions-content {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 64px 24px 80px;
+}
+
+.mentions-section {
+  margin-bottom: 36px;
+}
+
+.mentions-section h2 {
+  font-size: 1.25rem;
+  color: #0f1b2d;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #f5c518;
+  display: inline-block;
+}
+
+.mentions-section p {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #3a4455;
+}
+
+.mentions-section a {
+  color: #0f1b2d;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.mentions-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mentions-section ul li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #3a4455;
+}
+
+.mentions-section ul li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 8px;
+  height: 8px;
+  background-color: #f5c518;
+  border-radius: 50%;
+}
+
+.mentions-section ul li a {
+  color: #0f1b2d;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.mentions-footer {
+  margin-top: 48px;
+  text-align: center;
+  font-style: italic;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .mentions-hero {
+    padding: 56px 20px 48px;
+  }
+
+  .mentions-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .mentions-content {
+    padding: 40px 20px 60px;
+  }
+}

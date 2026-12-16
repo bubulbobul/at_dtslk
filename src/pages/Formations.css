@@ -1,0 +1,96 @@
+/* Formations.css */
+
+.formations-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 56px 24px;
+}
+
+.formations-page h1 {
+  font-size: 2rem;
+  color: #0f1b2d;
+  margin-bottom: 16px;
+}
+
+.formations-intro {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 32px;
+}
+
+.formations-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+.formations-table th {
+  background-color: #0f1b2d;
+  color: #f5c518;
+  text-align: left;
+  padding: 12px 16px;
+  font-weight: 600;
+}
+
+.formations-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e0e0e0;
+  vertical-align: top;
+}
+
+.formations-table tbody tr {
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.formations-table tbody tr:hover {
+  background-color: #f9f5e0;
+}
+
+.formations-table a {
+  color: #0f1b2d;
+  text-decoration: none;
+}
+
+.formations-table a:hover {
+  color: #f5c518;
+}
+
+.formations-note {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 32px;
+  padding: 16px;
+  background: #f7f8fa;
+  border-radius: 6px;
+  border-left: 4px solid #f5c518;
+}
+
+.btn-download {
+  display: inline-block;
+  background-color: #0f1b2d;
+  color: #f5c518;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.btn-download:hover {
+  background-color: #1a2d47;
+}
+
+@media (max-width: 600px) {
+  .formations-page h1 {
+    font-size: 1.5rem;
+  }
+
+  .formations-table th,
+  .formations-table td {
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+}
